@@ -7,7 +7,7 @@ beautifulsoup4
 
 # changelog.py
 pygithub
-gitpython>=3.1.30
+gitpython>=3.1.59
 
 # uploading wheels
 twine
